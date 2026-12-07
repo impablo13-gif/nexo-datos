@@ -52,7 +52,10 @@ export async function descargar() {
 
 if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
   const salida = process.argv[2] || 'clasificacion.json'
-  const datos = await descargar()
+  let datos
+  for (let n = 1; ; n++) { // la web de la RFEF falla de vez en cuando: 3 intentos
+    try { datos = await descargar(); break } catch (e) { if (n === 3) throw e; await new Promise((r) => setTimeout(r, 5000)) }
+  }
   writeFileSync(salida, JSON.stringify(datos, null, 1) + '\n')
   console.log(`${datos.texto.split('\n').length} equipos, jornada ${datos.jornada} → ${salida}`)
 }
