@@ -46,7 +46,7 @@ export async function descargar() {
   const jornada = q.jor
   const html = await pedir(`${BASE}NFG_VisClasificacion?cod_primaria=${q.prim}${jornada ? `&codjornada=${jornada}` : ''}&codcompeticion=${q.comp}&codgrupo=${q.grupo}`)
   const filas = tablaDesdeHtml(html)
-  if (filas.length < 8) throw new Error(`La RFEF devolvió ${filas.length} filas: la web ha cambiado o pide otra sesión.`)
+  if (filas.length < 8) throw new Error(`La RFEF devolvió ${filas.length} filas: la web ha cambiado o pide otra sesión. Respuesta (${html.length} bytes): ${html.replace(/\s+/g, ' ').slice(0, 300)}`)
   return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n') }
 }
 
