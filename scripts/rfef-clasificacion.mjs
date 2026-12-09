@@ -55,8 +55,30 @@ export function escudosDesdeHtml(html) {
   return out
 }
 
+// Partidos de una página de jornada: [{ l, v, f: '2026-12-05', h: '16:00' }].
+export function partidosDesdeHtml(html) {
+  const texto = (s) => entidades(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim()
+  return html.split(/class="?escudo_widgetL\b/).slice(1).flatMap((b) => {
+    const [l, v] = ['font_widgetL', 'font_widgetV'].map((c) => b.match(new RegExp(`class="?${c}"?[^>]*>\\s*<h4>([\\s\\S]*?)</h4>`))?.[1])
+    if (!l || !v) return []
+    const f = b.match(/(\d{2})-(\d{2})-(\d{4})/)
+    return [{ l: texto(l), v: texto(v), f: f ? `${f[3]}-${f[2]}-${f[1]}` : '', h: b.match(/class="?horario[^>]*>\s*(\d{1,2}:\d{2})/)?.[1] || '' }]
+  })
+}
+
+// La web oculta los marcadores: salen de restar la clasificación de la jornada anterior a la de esta.
+export function conResultados(partidos, tablas) {
+  const leer = (t = []) => new Map(t.map((l) => { const c = l.split('\t'); const n = c.slice(2).map(Number); return [c[1], { pj: n[1] + n[5], gf: n[9], gc: n[10] }] }))
+  return Object.fromEntries(Object.entries(partidos).map(([j, lista]) => {
+    const antes = leer(tablas[j - 1])
+    const despues = leer(tablas[j])
+    const marcador = (eq) => { const d = despues.get(eq); const a = antes.get(eq) || { pj: 0, gf: 0, gc: 0 }; return d && (Number(j) === 1 || antes.size) && d.pj === a.pj + 1 ? [d.gf - a.gf, d.gc - a.gc] : null }
+    return [j, lista.map((p) => { const x = marcador(p.l); const y = marcador(p.v); return x && y && x[0] === y[1] && x[1] === y[0] ? { ...p, r: `${x[0]}-${x[1]}` } : p })]
+  }))
+}
+
 // cache: tablas de jornadas ya bajadas { n: filas }. La RFEF corta tras unas 10 peticiones, así que cada ejecución pide solo lo que falta.
-export async function descargar(cache = {}) {
+export async function descargar(cache = {}, cachePartidos = {}) {
   let cookie = ''
   // Las redirecciones se siguen a mano: la cookie de sesión llega en una redirección intermedia.
   const pedir = async (url) => {
@@ -100,7 +122,17 @@ export async function descargar(cache = {}) {
     tablas.push(filas)
     forma = formaDeTablas(tablas)
   } catch (e) { console.error('Sin forma de los equipos:', e.message) } // se publica solo la tabla
-  return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}), escudos: escudosDesdeHtml(paginaJornada), tablas: guardadas }
+  // Calendario: siempre la última jornada y la siguiente; del resto, unas pocas por ejecución hasta tenerlas todas.
+  const partidos = { ...cachePartidos }
+  const total = (filas.length - 1) * 2
+  const faltan = Array.from({ length: total }, (_, i) => i + 1).filter((j) => !partidos[j]).sort((a, b) => Math.abs(a - jornadaMax) - Math.abs(b - jornadaMax))
+  for (const j of [...new Set([jornadaMax + 1, jornadaMax, ...faltan])].filter((j) => j <= total).slice(0, 6)) {
+    await new Promise((r) => setTimeout(r, 1500))
+    const lista = partidosDesdeHtml(await pedir(`${urlJornada}&CodJornada=${j}`).catch(() => ''))
+    if (!lista.length) break // la RFEF ha cortado: el resto, en la siguiente ejecución
+    partidos[j] = lista
+  }
+  return { partidos: conResultados(partidos, { ...guardadas, [jornadaMax]: filas }), actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}), escudos: escudosDesdeHtml(paginaJornada), tablas: guardadas }
 }
 
 if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
@@ -109,7 +141,7 @@ if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
   try { previo = JSON.parse(readFileSync(salida, 'utf8')) } catch { /* primera vez */ }
   let datos
   for (let n = 1; ; n++) { // la web de la RFEF falla de vez en cuando: 3 intentos
-    try { datos = await descargar(previo.tablas); break } catch (e) { if (n === 3) throw e; await new Promise((r) => setTimeout(r, 5000)) }
+    try { datos = await descargar(previo.tablas, previo.partidos); break } catch (e) { if (n === 3) throw e; await new Promise((r) => setTimeout(r, 5000)) }
   }
   if (!datos.forma && previo.forma) datos.forma = previo.forma
   if (!Object.keys(datos.escudos).length && previo.escudos) datos.escudos = previo.escudos
