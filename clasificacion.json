@@ -1,7 +1,25 @@
 {
- "actualizado": "2026-12-09T18:07:21.683Z",
+ "actualizado": "2026-12-09T22:50:45.283Z",
  "jornada": 12,
  "texto": "1\tO Parrulo F.S.\t32\t6\t4\t2\t0\t6\t6\t0\t0\t59\t20\n2\tI.E.S. Coruxo F.S. \"A\"\t31\t6\t4\t1\t1\t6\t6\t0\t0\t58\t30\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t29\t6\t5\t1\t0\t6\t4\t1\t1\t57\t37\n4\tTrepalio León Sala\t23\t6\t4\t1\t1\t6\t3\t1\t2\t53\t30\n5\tNoia Portus Apostoli\t23\t6\t6\t0\t0\t6\t1\t2\t3\t54\t41\n6\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t6\t2\t1\t3\t53\t46\n7\tRedondela F.S. Rodavigo\t19\t6\t3\t0\t3\t6\t3\t1\t2\t60\t52\n8\t5 Coruña F.S.\t16\t6\t4\t0\t2\t6\t1\t1\t4\t48\t49\n9\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t6\t1\t1\t4\t47\t47\n10\tValladolid Tierno Galván AGROCESA\t15\t6\t3\t1\t2\t6\t1\t2\t3\t48\t42\n11\tTroula Betanzos Grelo F.S.\t15\t6\t3\t0\t3\t6\t2\t0\t4\t47\t51\n12\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t6\t2\t1\t3\t6\t1\t0\t5\t44\t60\n13\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t6\t0\t0\t6\t41\t60\n14\tCarballiño F.S.\t8\t6\t2\t2\t2\t6\t0\t0\t6\t38\t64\n15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t6\t0\t0\t6\t29\t78\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t6\t0\t0\t6\t31\t60",
+ "escudos": {
+  "Noia Portus Apostoli": "https://rfef.filesnovanet.es/pnfg/pimg/Equipos/escudos_nuevos/206140_50x50.png",
+  "C.D. Inter Sala Casas Rurales El Rincón del Abuelo": "https://rfef.filesnovanet.es/pnfg/var/docs/1718/DOCS/201711/2/1262cfae11b8721824b671e8e7fc57a2.jpg",
+  "5 Coruña F.S.": "https://rfef.filesnovanet.es/pnfg/var/docs/2122/DOCS/20223/22/f80d6428cfd42dc147aef2bc459cfca2.jpg",
+  "Redondela F.S. Rodavigo": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079008881_E.LOGO_NUEVO.PNG",
+  "I.E.S. Coruxo F.S. \"A\"": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079011101_WhatsApp_Image_2025_10_13_at_10.07.33_1_.jpeg",
+  "Valladolid Tierno Galván AGROCESA": "https://rfef.filesnovanet.es/pnfg/var/docs/1819/DOCS/201811/5/3ec1690c25d73813302d6fecdb6a6529.jpg",
+  "Trepalio León Sala": "https://rfef.filesnovanet.es/pnfg/var/docs/2021/DOCS/202012/2/c4c41890b96782eba09a5c650cba2c2c.jpg",
+  "Carballiño F.S.": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079008550_ESCUDO_CARBALLI__O.jpg",
+  "C.D. San Cristobal Cochinillo Tabladillo": "https://rfef.filesnovanet.es/pnfg/var/docs/1415/DOCS/201411/14/f0fcbb7d69178842829e25d1e32c406b_XyWLkZmY.jpg",
+  "O Parrulo F.S.": "https://rfef.filesnovanet.es/pnfg/pimg/Equipos/escudos_nuevos/205729_50x50.png",
+  "Sibuscascoche Ribeira Fútbol Sala": "https://rfef.filesnovanet.es/pnfg/var/docs/2122/DOCS/20223/23/db9e6e4a191e4b82d50d65b7265fae36.jpg",
+  "Agrocesa Crianza Ibérica F.S. Salamanca": "https://rfef.filesnovanet.es/pnfg/var/docs/anterior/1314/DOCS/20141/31/b9e00b9ecb30faf9cb7e7f37cd71388b_R1tjkUlT.jpg",
+  "Guardo FS \"A\"": "https://rfef.filesnovanet.es/pnfg/var/docs/2223/DOCS/202211/21/387a089dda8206ec8c88ee8248477f0c.jpg",
+  "Troula Betanzos Grelo F.S.": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079039558_Escudo_Troula.jpeg",
+  "Valladolid Sport Sala \"A\"": "https://rfef.filesnovanet.es/pnfg/var/docs/1920/DOCS/201910/2/544e5b36399de7d83b753e180d391441.jpg",
+  "Lugo Sala Acasti Reformas": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079040091_L.SALA_SIN_FONDO.png"
+ },
  "forma": {
   "Trepalio León Sala": [
    "7-2",
@@ -179,23 +197,5 @@
    "4-0",
    "4-9"
   ]
- },
- "escudos": {
-  "Noia Portus Apostoli": "https://rfef.filesnovanet.es/pnfg/pimg/Equipos/escudos_nuevos/206140_50x50.png",
-  "C.D. Inter Sala Casas Rurales El Rincón del Abuelo": "https://rfef.filesnovanet.es/pnfg/var/docs/1718/DOCS/201711/2/1262cfae11b8721824b671e8e7fc57a2.jpg",
-  "5 Coruña F.S.": "https://rfef.filesnovanet.es/pnfg/var/docs/2122/DOCS/20223/22/f80d6428cfd42dc147aef2bc459cfca2.jpg",
-  "Redondela F.S. Rodavigo": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079008881_E.LOGO_NUEVO.PNG",
-  "I.E.S. Coruxo F.S. \"A\"": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079011101_WhatsApp_Image_2025_10_13_at_10.07.33_1_.jpeg",
-  "Valladolid Tierno Galván AGROCESA": "https://rfef.filesnovanet.es/pnfg/var/docs/1819/DOCS/201811/5/3ec1690c25d73813302d6fecdb6a6529.jpg",
-  "Trepalio León Sala": "https://rfef.filesnovanet.es/pnfg/var/docs/2021/DOCS/202012/2/c4c41890b96782eba09a5c650cba2c2c.jpg",
-  "Carballiño F.S.": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079008550_ESCUDO_CARBALLI__O.jpg",
-  "C.D. San Cristobal Cochinillo Tabladillo": "https://rfef.filesnovanet.es/pnfg/var/docs/1415/DOCS/201411/14/f0fcbb7d69178842829e25d1e32c406b_XyWLkZmY.jpg",
-  "O Parrulo F.S.": "https://rfef.filesnovanet.es/pnfg/pimg/Equipos/escudos_nuevos/205729_50x50.png",
-  "Sibuscascoche Ribeira Fútbol Sala": "https://rfef.filesnovanet.es/pnfg/var/docs/2122/DOCS/20223/23/db9e6e4a191e4b82d50d65b7265fae36.jpg",
-  "Agrocesa Crianza Ibérica F.S. Salamanca": "https://rfef.filesnovanet.es/pnfg/var/docs/anterior/1314/DOCS/20141/31/b9e00b9ecb30faf9cb7e7f37cd71388b_R1tjkUlT.jpg",
-  "Guardo FS \"A\"": "https://rfef.filesnovanet.es/pnfg/var/docs/2223/DOCS/202211/21/387a089dda8206ec8c88ee8248477f0c.jpg",
-  "Troula Betanzos Grelo F.S.": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079039558_Escudo_Troula.jpeg",
-  "Valladolid Sport Sala \"A\"": "https://rfef.filesnovanet.es/pnfg/var/docs/1920/DOCS/201910/2/544e5b36399de7d83b753e180d391441.jpg",
-  "Lugo Sala Acasti Reformas": "https://rfef.filesnovanet.es/pnfg/pimg/Clubes/00100_0079040091_L.SALA_SIN_FONDO.png"
  }
 }
