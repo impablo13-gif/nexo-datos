@@ -45,6 +45,16 @@ export function formaDeTablas(tablas = []) {
   return out
 }
 
+// Escudos { equipo: url } de la página de jornadas de la RFEF (cada equipo lleva su imagen junto al nombre).
+export function escudosDesdeHtml(html) {
+  const out = {}
+  const poner = (nombre, url) => { const n = entidades(nombre.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim(); if (n && url.startsWith('https://') && !out[n]) out[n] = url }
+  // Local: imagen y luego nombre. Visitante: nombre y luego imagen.
+  for (const m of html.matchAll(/<img[^>]*src="?([^"\s>]+)"?[^>]*escudo_widget2[^>]*>[\s\S]{0,200}?<h4>([\s\S]*?)<\/h4>/gi)) poner(m[2], m[1])
+  for (const m of html.matchAll(/<h4>([^<]*)<\/h4>(?:(?!<h4)[\s\S]){0,300}?escudo_widgetV>\s*<img[^>]*src="?([^"\s>]+)/gi)) poner(m[1], m[2])
+  return out
+}
+
 export async function descargar() {
   let cookie = ''
   // Las redirecciones se siguen a mano: la cookie de sesión llega en una redirección intermedia.
@@ -59,7 +69,7 @@ export async function descargar() {
     }
     throw new Error('Demasiadas redirecciones en la web de la RFEF.')
   }
-  await pedir(`${BASE}NFG_CmpJornada?cod_primaria=${q.prim}&CodCompeticion=${q.comp}&CodGrupo=${q.grupo}&CodTemporada=22${q.jor ? `&CodJornada=${q.jor}` : ''}`)
+  const paginaJornada = await pedir(`${BASE}NFG_CmpJornada?cod_primaria=${q.prim}&CodCompeticion=${q.comp}&CodGrupo=${q.grupo}&CodTemporada=22${q.jor ? `&CodJornada=${q.jor}` : ''}`)
   const jornada = q.jor
   const html = await pedir(`${BASE}NFG_VisClasificacion?cod_primaria=${q.prim}${jornada ? `&codjornada=${jornada}` : ''}&codcompeticion=${q.comp}&codgrupo=${q.grupo}`)
   const filas = tablaDesdeHtml(html)
@@ -73,7 +83,7 @@ export async function descargar() {
     tablas.push(filas)
     forma = formaDeTablas(tablas)
   } catch (e) { console.error('Sin forma de los equipos:', e.message) } // se publica solo la tabla
-  return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}) }
+  return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}), escudos: escudosDesdeHtml(paginaJornada) }
 }
 
 if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
