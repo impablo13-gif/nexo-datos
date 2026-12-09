@@ -1,7 +1,7 @@
 // Descarga la clasificación pública de la RFEF y la guarda como JSON (texto en el mismo formato que "pegar tabla" de Nexo).
 // Uso: node scripts/rfef-clasificacion.mjs <salida.json>   (variables opcionales: RFEF_COMP, RFEF_GRUPO, RFEF_JORNADA)
 // La web exige una cookie de sesión: se pide primero la página, se guarda la cookie y se reenvía.
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 
 const q = { prim: '1000120', comp: process.env.RFEF_COMP || '33836170', grupo: process.env.RFEF_GRUPO || '33836171', jor: process.env.RFEF_JORNADA || '' }
 const BASE = 'https://resultados.rfef.es/pnfg/NPcd/'
@@ -69,7 +69,8 @@ export async function descargar() {
     }
     throw new Error('Demasiadas redirecciones en la web de la RFEF.')
   }
-  const paginaJornada = await pedir(`${BASE}NFG_CmpJornada?cod_primaria=${q.prim}&CodCompeticion=${q.comp}&CodGrupo=${q.grupo}&CodTemporada=22${q.jor ? `&CodJornada=${q.jor}` : ''}`)
+  const urlJornada = `${BASE}NFG_CmpJornada?cod_primaria=${q.prim}&CodCompeticion=${q.comp}&CodGrupo=${q.grupo}&CodTemporada=22${q.jor ? `&CodJornada=${q.jor}` : ''}`
+  const paginaJornada = await pedir(urlJornada)
   const jornada = q.jor
   const html = await pedir(`${BASE}NFG_VisClasificacion?cod_primaria=${q.prim}${jornada ? `&codjornada=${jornada}` : ''}&codcompeticion=${q.comp}&codgrupo=${q.grupo}`)
   const filas = tablaDesdeHtml(html)
@@ -79,7 +80,18 @@ export async function descargar() {
   let forma
   try {
     const tablas = []
-    for (let j = 1; j < jornadaMax; j++) tablas.push(tablaDesdeHtml(await pedir(`${BASE}NFG_VisClasificacion?cod_primaria=${q.prim}&codjornada=${j}&codcompeticion=${q.comp}&codgrupo=${q.grupo}`)))
+    for (let j = 1; j < jornadaMax; j++) {
+      // La RFEF devuelve páginas vacías si se le pide muy seguido: pausa, sesión nueva y otro intento.
+      let t = []
+      for (let n = 0; n < 4 && t.length < 8; n++) {
+        await new Promise((r) => setTimeout(r, n ? 15000 : 1500))
+        if (n) { cookie = ''; await pedir(urlJornada) }
+        t = tablaDesdeHtml(await pedir(`${BASE}NFG_VisClasificacion?cod_primaria=${q.prim}&codjornada=${j}&codcompeticion=${q.comp}&codgrupo=${q.grupo}`))
+      }
+      // Con un hueco la forma saldría incompleta y con partidos viejos como «últimos»: mejor conservar la anterior.
+      if (t.length < 8) throw new Error(`jornada ${j} vacía`)
+      tablas.push(t)
+    }
     tablas.push(filas)
     forma = formaDeTablas(tablas)
   } catch (e) { console.error('Sin forma de los equipos:', e.message) } // se publica solo la tabla
@@ -92,6 +104,10 @@ if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
   for (let n = 1; ; n++) { // la web de la RFEF falla de vez en cuando: 3 intentos
     try { datos = await descargar(); break } catch (e) { if (n === 3) throw e; await new Promise((r) => setTimeout(r, 5000)) }
   }
+  let previo = {}
+  try { previo = JSON.parse(readFileSync(salida, 'utf8')) } catch { /* primera vez */ }
+  if (!datos.forma && previo.forma) datos.forma = previo.forma
+  if (!Object.keys(datos.escudos).length && previo.escudos) datos.escudos = previo.escudos
   writeFileSync(salida, JSON.stringify(datos, null, 1) + '\n')
   console.log(`${datos.texto.split('\n').length} equipos, jornada ${datos.jornada} → ${salida}`)
 }
