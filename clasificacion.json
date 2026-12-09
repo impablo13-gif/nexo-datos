@@ -1,5 +1,183 @@
 {
- "actualizado": "2026-12-09T12:34:35.845Z",
+ "actualizado": "2026-12-09T17:54:08.564Z",
  "jornada": 12,
- "texto": "1\tO Parrulo F.S.\t32\t6\t4\t2\t0\t6\t6\t0\t0\t59\t20\n2\tI.E.S. Coruxo F.S. \"A\"\t31\t6\t4\t1\t1\t6\t6\t0\t0\t58\t30\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t29\t6\t5\t1\t0\t6\t4\t1\t1\t57\t37\n4\tTrepalio León Sala\t23\t6\t4\t1\t1\t6\t3\t1\t2\t53\t30\n5\tNoia Portus Apostoli\t23\t6\t6\t0\t0\t6\t1\t2\t3\t54\t41\n6\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t6\t2\t1\t3\t53\t46\n7\tRedondela F.S. Rodavigo\t19\t6\t3\t0\t3\t6\t3\t1\t2\t60\t52\n8\t5 Coruña F.S.\t16\t6\t4\t0\t2\t6\t1\t1\t4\t48\t49\n9\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t6\t1\t1\t4\t47\t47\n10\tValladolid Tierno Galván AGROCESA\t15\t6\t3\t1\t2\t6\t1\t2\t3\t48\t42\n11\tTroula Betanzos Grelo F.S.\t15\t6\t3\t0\t3\t6\t2\t0\t4\t47\t51\n12\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t6\t2\t1\t3\t6\t1\t0\t5\t44\t60\n13\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t6\t0\t0\t6\t41\t60\n14\tCarballiño F.S.\t8\t6\t2\t2\t2\t6\t0\t0\t6\t38\t64\n15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t6\t0\t0\t6\t29\t78\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t6\t0\t0\t6\t31\t60"
+ "texto": "1\tO Parrulo F.S.\t32\t6\t4\t2\t0\t6\t6\t0\t0\t59\t20\n2\tI.E.S. Coruxo F.S. \"A\"\t31\t6\t4\t1\t1\t6\t6\t0\t0\t58\t30\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t29\t6\t5\t1\t0\t6\t4\t1\t1\t57\t37\n4\tTrepalio León Sala\t23\t6\t4\t1\t1\t6\t3\t1\t2\t53\t30\n5\tNoia Portus Apostoli\t23\t6\t6\t0\t0\t6\t1\t2\t3\t54\t41\n6\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t6\t2\t1\t3\t53\t46\n7\tRedondela F.S. Rodavigo\t19\t6\t3\t0\t3\t6\t3\t1\t2\t60\t52\n8\t5 Coruña F.S.\t16\t6\t4\t0\t2\t6\t1\t1\t4\t48\t49\n9\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t6\t1\t1\t4\t47\t47\n10\tValladolid Tierno Galván AGROCESA\t15\t6\t3\t1\t2\t6\t1\t2\t3\t48\t42\n11\tTroula Betanzos Grelo F.S.\t15\t6\t3\t0\t3\t6\t2\t0\t4\t47\t51\n12\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t6\t2\t1\t3\t6\t1\t0\t5\t44\t60\n13\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t6\t0\t0\t6\t41\t60\n14\tCarballiño F.S.\t8\t6\t2\t2\t2\t6\t0\t0\t6\t38\t64\n15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t6\t0\t0\t6\t29\t78\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t6\t0\t0\t6\t31\t60",
+ "forma": {
+  "Trepalio León Sala": [
+   "7-2",
+   "2-3",
+   "2-2",
+   "7-1",
+   "2-4",
+   "8-5",
+   "4-2",
+   "5-1",
+   "4-1"
+  ],
+  "5 Coruña F.S.": [
+   "6-2",
+   "4-4",
+   "1-3",
+   "3-6",
+   "2-6",
+   "5-8",
+   "6-2",
+   "3-4",
+   "3-1"
+  ],
+  "I.E.S. Coruxo F.S. \"A\"": [
+   "5-2",
+   "6-2",
+   "3-1",
+   "5-2",
+   "8-2",
+   "5-4",
+   "3-3",
+   "6-3",
+   "1-4"
+  ],
+  "O Parrulo F.S.": [
+   "4-1",
+   "5-3",
+   "2-2",
+   "5-0",
+   "2-2",
+   "4-1",
+   "7-1",
+   "5-1",
+   "4-3"
+  ],
+  "Agrocesa Crianza Ibérica F.S. Salamanca": [
+   "7-5",
+   "4-4",
+   "4-2",
+   "5-1",
+   "2-2",
+   "8-3",
+   "6-3",
+   "4-3",
+   "6-3"
+  ],
+  "Troula Betanzos Grelo F.S.": [
+   "5-3",
+   "2-6",
+   "2-4",
+   "6-4",
+   "4-2",
+   "6-3",
+   "3-6",
+   "4-5",
+   "9-4"
+  ],
+  "C.D. San Cristobal Cochinillo Tabladillo": [
+   "4-3",
+   "4-4",
+   "3-5",
+   "4-1",
+   "1-5",
+   "1-4",
+   "9-4",
+   "5-4",
+   "1-3"
+  ],
+  "Lugo Sala Acasti Reformas": [
+   "7-7",
+   "3-2",
+   "5-4",
+   "1-5",
+   "5-1",
+   "2-6",
+   "2-2",
+   "1-5",
+   "8-4"
+  ],
+  "Redondela F.S. Rodavigo": [
+   "7-7",
+   "3-5",
+   "7-2",
+   "4-6",
+   "6-2",
+   "6-4",
+   "6-4",
+   "3-6",
+   "5-6"
+  ],
+  "Valladolid Sport Sala \"A\"": [
+   "3-4",
+   "4-1",
+   "4-5",
+   "0-5",
+   "2-5",
+   "3-6",
+   "2-6",
+   "2-8",
+   "2-3"
+  ],
+  "Valladolid Tierno Galván AGROCESA": [
+   "5-7",
+   "6-2",
+   "5-3",
+   "3-3",
+   "6-2",
+   "4-5",
+   "2-2",
+   "4-5",
+   "3-4"
+  ],
+  "Carballiño F.S.": [
+   "3-5",
+   "4-4",
+   "2-6",
+   "3-3",
+   "2-8",
+   "2-5",
+   "4-6",
+   "1-5",
+   "3-2"
+  ],
+  "Sibuscascoche Ribeira Fútbol Sala": [
+   "2-5",
+   "1-9",
+   "2-7",
+   "1-7",
+   "5-2",
+   "3-8",
+   "4-9",
+   "0-4",
+   "4-8"
+  ],
+  "Noia Portus Apostoli": [
+   "1-4",
+   "9-1",
+   "4-2",
+   "6-3",
+   "4-4",
+   "5-2",
+   "3-3",
+   "5-4",
+   "6-5"
+  ],
+  "C.D. Inter Sala Casas Rurales El Rincón del Abuelo": [
+   "2-6",
+   "2-6",
+   "6-2",
+   "2-5",
+   "4-4",
+   "4-6",
+   "2-4",
+   "8-2",
+   "3-6"
+  ],
+  "Guardo FS \"A\"": [
+   "2-7",
+   "1-4",
+   "2-4",
+   "1-4",
+   "2-6",
+   "6-2",
+   "1-7",
+   "4-0",
+   "4-9"
+  ]
+ }
 }
