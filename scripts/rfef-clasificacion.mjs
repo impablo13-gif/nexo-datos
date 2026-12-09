@@ -73,7 +73,7 @@ export async function descargar() {
     tablas.push(filas)
     forma = formaDeTablas(tablas)
   } catch (e) { console.error('Sin forma de los equipos:', e.message) } // se publica solo la tabla
-  return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n') }
+  return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}) }
 }
 
 if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
