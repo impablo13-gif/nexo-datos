@@ -28,6 +28,23 @@ export function tablaDesdeHtml(html) {
   return filas.filter((l) => { const e = l.split('\t')[1]; return vistos.has(e) ? false : vistos.add(e) })
 }
 
+// tablas: líneas de la clasificación tras cada jornada (acumuladas). Devuelve { equipo: ['3-1', '2-2', …] } con
+// los marcadores (a favor-en contra) de cada partido jugado, en orden. Una jornada de descanso no añade nada.
+export function formaDeTablas(tablas = []) {
+  const leer = (l) => { const c = l.split('	'); const n = c.slice(2).map(Number); return [c[1], { pj: n[1] + n[5], gf: n[9], gc: n[10] }] }
+  const out = {}
+  let previa = new Map()
+  for (const t of tablas) {
+    const actual = new Map(t.map(leer))
+    for (const [eq, v] of actual) {
+      const p = previa.get(eq) || { pj: 0, gf: 0, gc: 0 }
+      if (v.pj === p.pj + 1) (out[eq] ||= []).push(`${v.gf - p.gf}-${v.gc - p.gc}`)
+    }
+    previa = actual
+  }
+  return out
+}
+
 export async function descargar() {
   let cookie = ''
   // Las redirecciones se siguen a mano: la cookie de sesión llega en una redirección intermedia.
@@ -47,6 +64,15 @@ export async function descargar() {
   const html = await pedir(`${BASE}NFG_VisClasificacion?cod_primaria=${q.prim}${jornada ? `&codjornada=${jornada}` : ''}&codcompeticion=${q.comp}&codgrupo=${q.grupo}`)
   const filas = tablaDesdeHtml(html)
   if (filas.length < 8) throw new Error(`La RFEF devolvió ${filas.length} filas: la web ha cambiado o pide otra sesión. Respuesta (${html.length} bytes): ${html.replace(/\s+/g, ' ').slice(0, 300)}`)
+  const jornadaMax = Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] }))
+  // Forma de cada equipo: la tabla de cada jornada es acumulada; restando una de otra salen los marcadores exactos.
+  let forma
+  try {
+    const tablas = []
+    for (let j = 1; j < jornadaMax; j++) tablas.push(tablaDesdeHtml(await pedir(`${BASE}NFG_VisClasificacion?cod_primaria=${q.prim}&codjornada=${j}&codcompeticion=${q.comp}&codgrupo=${q.grupo}`)))
+    tablas.push(filas)
+    forma = formaDeTablas(tablas)
+  } catch (e) { console.error('Sin forma de los equipos:', e.message) } // se publica solo la tabla
   return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n') }
 }
 
