@@ -1,5 +1,339 @@
 {
- "actualizado": "2026-12-09T22:53:20.290Z",
+ "partidos": {
+  "9": [
+   {
+    "l": "Carballiño F.S.",
+    "v": "Valladolid Sport Sala \"A\"",
+    "f": "2026-11-14",
+    "h": "16:00",
+    "r": "3-2"
+   },
+   {
+    "l": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "v": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "f": "2026-11-14",
+    "h": "16:00",
+    "r": "3-6"
+   },
+   {
+    "l": "5 Coruña F.S.",
+    "v": "C.D. San Cristobal Cochinillo Tabladillo",
+    "f": "2026-11-14",
+    "h": "16:00",
+    "r": "3-1"
+   },
+   {
+    "l": "Sibuscascoche Ribeira Fútbol Sala",
+    "v": "Lugo Sala Acasti Reformas",
+    "f": "2026-11-14",
+    "h": "16:00",
+    "r": "4-8"
+   },
+   {
+    "l": "I.E.S. Coruxo F.S. \"A\"",
+    "v": "Trepalio León Sala",
+    "f": "2026-11-14",
+    "h": "16:30",
+    "r": "1-4"
+   },
+   {
+    "l": "Valladolid Tierno Galván AGROCESA",
+    "v": "O Parrulo F.S.",
+    "f": "2026-11-14",
+    "h": "16:30",
+    "r": "3-4"
+   },
+   {
+    "l": "Troula Betanzos Grelo F.S.",
+    "v": "Guardo FS \"A\"",
+    "f": "2026-11-14",
+    "h": "17:00",
+    "r": "9-4"
+   },
+   {
+    "l": "Noia Portus Apostoli",
+    "v": "Redondela F.S. Rodavigo",
+    "f": "2026-11-15",
+    "h": "12:45",
+    "r": "6-5"
+   }
+  ],
+  "10": [
+   {
+    "l": "C.D. San Cristobal Cochinillo Tabladillo",
+    "v": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "f": "2026-11-21",
+    "h": "16:00",
+    "r": "8-5"
+   },
+   {
+    "l": "Guardo FS \"A\"",
+    "v": "5 Coruña F.S.",
+    "f": "2026-11-21",
+    "h": "17:30",
+    "r": "1-4"
+   },
+   {
+    "l": "O Parrulo F.S.",
+    "v": "Sibuscascoche Ribeira Fútbol Sala",
+    "f": "2026-11-21",
+    "h": "18:00",
+    "r": "11-0"
+   },
+   {
+    "l": "Valladolid Sport Sala \"A\"",
+    "v": "I.E.S. Coruxo F.S. \"A\"",
+    "f": "2026-11-21",
+    "h": "18:45",
+    "r": "1-6"
+   },
+   {
+    "l": "Redondela F.S. Rodavigo",
+    "v": "Valladolid Tierno Galván AGROCESA",
+    "f": "2026-11-21",
+    "h": "20:00",
+    "r": "3-1"
+   },
+   {
+    "l": "Lugo Sala Acasti Reformas",
+    "v": "Troula Betanzos Grelo F.S.",
+    "f": "2026-11-21",
+    "h": "20:00",
+    "r": "7-2"
+   },
+   {
+    "l": "Trepalio León Sala",
+    "v": "Noia Portus Apostoli",
+    "f": "2026-11-22",
+    "h": "12:00",
+    "r": "8-3"
+   },
+   {
+    "l": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "v": "Carballiño F.S.",
+    "f": "2026-11-22",
+    "h": "13:00",
+    "r": "4-2"
+   }
+  ],
+  "11": [
+   {
+    "l": "Troula Betanzos Grelo F.S.",
+    "v": "O Parrulo F.S.",
+    "f": "2026-11-28",
+    "h": "12:30",
+    "r": "3-4"
+   },
+   {
+    "l": "Carballiño F.S.",
+    "v": "C.D. San Cristobal Cochinillo Tabladillo",
+    "f": "2026-11-28",
+    "h": "16:00",
+    "r": "5-4"
+   },
+   {
+    "l": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "v": "Guardo FS \"A\"",
+    "f": "2026-11-28",
+    "h": "16:00",
+    "r": "6-5"
+   },
+   {
+    "l": "5 Coruña F.S.",
+    "v": "Lugo Sala Acasti Reformas",
+    "f": "2026-11-28",
+    "h": "16:00",
+    "r": "8-6"
+   },
+   {
+    "l": "Noia Portus Apostoli",
+    "v": "Valladolid Sport Sala \"A\"",
+    "f": "2026-11-28",
+    "h": "16:30",
+    "r": "5-1"
+   },
+   {
+    "l": "Valladolid Tierno Galván AGROCESA",
+    "v": "Sibuscascoche Ribeira Fútbol Sala",
+    "f": "2026-11-28",
+    "h": "17:30",
+    "r": "7-4"
+   },
+   {
+    "l": "I.E.S. Coruxo F.S. \"A\"",
+    "v": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "f": "2026-11-28",
+    "h": "19:00",
+    "r": "6-3"
+   },
+   {
+    "l": "Redondela F.S. Rodavigo",
+    "v": "Trepalio León Sala",
+    "f": "2026-11-28",
+    "h": "20:00",
+    "r": "4-2"
+   }
+  ],
+  "12": [
+   {
+    "l": "C.D. San Cristobal Cochinillo Tabladillo",
+    "v": "I.E.S. Coruxo F.S. \"A\"",
+    "f": "2026-12-05",
+    "h": "16:00",
+    "r": "3-4"
+   },
+   {
+    "l": "Guardo FS \"A\"",
+    "v": "Carballiño F.S.",
+    "f": "2026-12-05",
+    "h": "16:00",
+    "r": "12-7"
+   },
+   {
+    "l": "Sibuscascoche Ribeira Fútbol Sala",
+    "v": "Troula Betanzos Grelo F.S.",
+    "f": "2026-12-05",
+    "h": "16:00",
+    "r": "3-1"
+   },
+   {
+    "l": "Lugo Sala Acasti Reformas",
+    "v": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "f": "2026-12-05",
+    "h": "20:00",
+    "r": "6-0"
+   },
+   {
+    "l": "Trepalio León Sala",
+    "v": "Valladolid Tierno Galván AGROCESA",
+    "f": "2026-12-06",
+    "h": "12:00",
+    "r": "2-2"
+   },
+   {
+    "l": "Valladolid Sport Sala \"A\"",
+    "v": "Redondela F.S. Rodavigo",
+    "f": "2026-12-06",
+    "h": "12:30",
+    "r": "7-6"
+   },
+   {
+    "l": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "v": "Noia Portus Apostoli",
+    "f": "2026-12-06",
+    "h": "16:00",
+    "r": "4-3"
+   },
+   {
+    "l": "O Parrulo F.S.",
+    "v": "5 Coruña F.S.",
+    "f": "2026-12-08",
+    "h": "20:00",
+    "r": "6-3"
+   }
+  ],
+  "13": [
+   {
+    "l": "Noia Portus Apostoli",
+    "v": "C.D. San Cristobal Cochinillo Tabladillo",
+    "f": "2026-12-12",
+    "h": "16:00"
+   },
+   {
+    "l": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "v": "O Parrulo F.S.",
+    "f": "2026-12-12",
+    "h": "16:00"
+   },
+   {
+    "l": "5 Coruña F.S.",
+    "v": "Sibuscascoche Ribeira Fútbol Sala",
+    "f": "2026-12-12",
+    "h": "16:00"
+   },
+   {
+    "l": "Redondela F.S. Rodavigo",
+    "v": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "f": "2026-12-12",
+    "h": "16:30"
+   },
+   {
+    "l": "I.E.S. Coruxo F.S. \"A\"",
+    "v": "Guardo FS \"A\"",
+    "f": "2026-12-12",
+    "h": "16:30"
+   },
+   {
+    "l": "Valladolid Tierno Galván AGROCESA",
+    "v": "Troula Betanzos Grelo F.S.",
+    "f": "2026-12-12",
+    "h": "17:30"
+   },
+   {
+    "l": "Trepalio León Sala",
+    "v": "Valladolid Sport Sala \"A\"",
+    "f": "2026-12-12",
+    "h": "18:00"
+   },
+   {
+    "l": "Carballiño F.S.",
+    "v": "Lugo Sala Acasti Reformas",
+    "f": "2026-12-13",
+    "h": "12:00"
+   }
+  ],
+  "14": [
+   {
+    "l": "Valladolid Tierno Galván AGROCESA",
+    "v": "Valladolid Sport Sala \"A\"",
+    "f": "2026-12-19",
+    "h": ""
+   },
+   {
+    "l": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "v": "Trepalio León Sala",
+    "f": "2026-12-19",
+    "h": ""
+   },
+   {
+    "l": "Lugo Sala Acasti Reformas",
+    "v": "I.E.S. Coruxo F.S. \"A\"",
+    "f": "2026-12-19",
+    "h": ""
+   },
+   {
+    "l": "O Parrulo F.S.",
+    "v": "Carballiño F.S.",
+    "f": "2026-12-19",
+    "h": ""
+   },
+   {
+    "l": "Sibuscascoche Ribeira Fútbol Sala",
+    "v": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "f": "2026-12-19",
+    "h": ""
+   },
+   {
+    "l": "Troula Betanzos Grelo F.S.",
+    "v": "5 Coruña F.S.",
+    "f": "2026-12-19",
+    "h": ""
+   },
+   {
+    "l": "Guardo FS \"A\"",
+    "v": "Noia Portus Apostoli",
+    "f": "2026-12-19",
+    "h": "16:00"
+   },
+   {
+    "l": "C.D. San Cristobal Cochinillo Tabladillo",
+    "v": "Redondela F.S. Rodavigo",
+    "f": "2026-12-20",
+    "h": "13:30"
+   }
+  ]
+ },
+ "actualizado": "2026-12-09T22:59:41.252Z",
  "jornada": 12,
  "texto": "1\tO Parrulo F.S.\t32\t6\t4\t2\t0\t6\t6\t0\t0\t59\t20\n2\tI.E.S. Coruxo F.S. \"A\"\t31\t6\t4\t1\t1\t6\t6\t0\t0\t58\t30\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t29\t6\t5\t1\t0\t6\t4\t1\t1\t57\t37\n4\tTrepalio León Sala\t23\t6\t4\t1\t1\t6\t3\t1\t2\t53\t30\n5\tNoia Portus Apostoli\t23\t6\t6\t0\t0\t6\t1\t2\t3\t54\t41\n6\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t6\t2\t1\t3\t53\t46\n7\tRedondela F.S. Rodavigo\t19\t6\t3\t0\t3\t6\t3\t1\t2\t60\t52\n8\t5 Coruña F.S.\t16\t6\t4\t0\t2\t6\t1\t1\t4\t48\t49\n9\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t6\t1\t1\t4\t47\t47\n10\tValladolid Tierno Galván AGROCESA\t15\t6\t3\t1\t2\t6\t1\t2\t3\t48\t42\n11\tTroula Betanzos Grelo F.S.\t15\t6\t3\t0\t3\t6\t2\t0\t4\t47\t51\n12\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t6\t2\t1\t3\t6\t1\t0\t5\t44\t60\n13\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t6\t0\t0\t6\t41\t60\n14\tCarballiño F.S.\t8\t6\t2\t2\t2\t6\t0\t0\t6\t38\t64\n15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t6\t0\t0\t6\t29\t78\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t6\t0\t0\t6\t31\t60",
  "forma": {
