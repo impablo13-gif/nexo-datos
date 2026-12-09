@@ -55,7 +55,8 @@ export function escudosDesdeHtml(html) {
   return out
 }
 
-export async function descargar() {
+// cache: tablas de jornadas ya bajadas { n: filas }. La RFEF corta tras unas 10 peticiones, así que cada ejecución pide solo lo que falta.
+export async function descargar(cache = {}) {
   let cookie = ''
   // Las redirecciones se siguen a mano: la cookie de sesión llega en una redirección intermedia.
   const pedir = async (url) => {
@@ -78,9 +79,12 @@ export async function descargar() {
   const jornadaMax = Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] }))
   // Forma de cada equipo: la tabla de cada jornada es acumulada; restando una de otra salen los marcadores exactos.
   let forma
+  const guardadas = { ...cache }
   try {
     const tablas = []
     for (let j = 1; j < jornadaMax; j++) {
+      // La última cerrada se vuelve a pedir siempre: pueden llegar resultados con retraso.
+      if (guardadas[j] && j < jornadaMax - 1) { tablas.push(guardadas[j]); continue }
       // La RFEF devuelve páginas vacías si se le pide muy seguido: pausa, sesión nueva y otro intento.
       let t = []
       for (let n = 0; n < 4 && t.length < 8; n++) {
@@ -91,21 +95,22 @@ export async function descargar() {
       // Con un hueco la forma saldría incompleta y con partidos viejos como «últimos»: mejor conservar la anterior.
       if (t.length < 8) throw new Error(`jornada ${j} vacía`)
       tablas.push(t)
+      guardadas[j] = t
     }
     tablas.push(filas)
     forma = formaDeTablas(tablas)
   } catch (e) { console.error('Sin forma de los equipos:', e.message) } // se publica solo la tabla
-  return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}), escudos: escudosDesdeHtml(paginaJornada) }
+  return { actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}), escudos: escudosDesdeHtml(paginaJornada), tablas: guardadas }
 }
 
 if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
   const salida = process.argv[2] || 'clasificacion.json'
-  let datos
-  for (let n = 1; ; n++) { // la web de la RFEF falla de vez en cuando: 3 intentos
-    try { datos = await descargar(); break } catch (e) { if (n === 3) throw e; await new Promise((r) => setTimeout(r, 5000)) }
-  }
   let previo = {}
   try { previo = JSON.parse(readFileSync(salida, 'utf8')) } catch { /* primera vez */ }
+  let datos
+  for (let n = 1; ; n++) { // la web de la RFEF falla de vez en cuando: 3 intentos
+    try { datos = await descargar(previo.tablas); break } catch (e) { if (n === 3) throw e; await new Promise((r) => setTimeout(r, 5000)) }
+  }
   if (!datos.forma && previo.forma) datos.forma = previo.forma
   if (!Object.keys(datos.escudos).length && previo.escudos) datos.escudos = previo.escudos
   writeFileSync(salida, JSON.stringify(datos, null, 1) + '\n')
