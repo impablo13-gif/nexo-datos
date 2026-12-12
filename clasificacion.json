@@ -1195,9 +1195,209 @@
     "f": "2027-03-06",
     "h": "17:00"
    }
+  ],
+  "23": [
+   {
+    "l": "Valladolid Tierno Galván AGROCESA",
+    "v": "Noia Portus Apostoli",
+    "f": "2027-03-20",
+    "h": ""
+   },
+   {
+    "l": "I.E.S. Coruxo F.S. \"A\"",
+    "v": "Redondela F.S. Rodavigo",
+    "f": "2027-03-20",
+    "h": ""
+   },
+   {
+    "l": "Carballiño F.S.",
+    "v": "Trepalio León Sala",
+    "f": "2027-03-20",
+    "h": ""
+   },
+   {
+    "l": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "v": "Valladolid Sport Sala \"A\"",
+    "f": "2027-03-20",
+    "h": ""
+   },
+   {
+    "l": "5 Coruña F.S.",
+    "v": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "f": "2027-03-20",
+    "h": ""
+   },
+   {
+    "l": "Troula Betanzos Grelo F.S.",
+    "v": "C.D. San Cristobal Cochinillo Tabladillo",
+    "f": "2027-03-20",
+    "h": ""
+   },
+   {
+    "l": "Sibuscascoche Ribeira Fútbol Sala",
+    "v": "Guardo FS \"A\"",
+    "f": "2027-03-20",
+    "h": ""
+   },
+   {
+    "l": "O Parrulo F.S.",
+    "v": "Lugo Sala Acasti Reformas",
+    "f": "2027-03-20",
+    "h": ""
+   }
+  ],
+  "24": [
+   {
+    "l": "Trepalio León Sala",
+    "v": "I.E.S. Coruxo F.S. \"A\"",
+    "f": "2027-04-10",
+    "h": ""
+   },
+   {
+    "l": "Valladolid Sport Sala \"A\"",
+    "v": "Carballiño F.S.",
+    "f": "2027-04-10",
+    "h": ""
+   },
+   {
+    "l": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "v": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "f": "2027-04-10",
+    "h": ""
+   },
+   {
+    "l": "C.D. San Cristobal Cochinillo Tabladillo",
+    "v": "5 Coruña F.S.",
+    "f": "2027-04-10",
+    "h": ""
+   },
+   {
+    "l": "Guardo FS \"A\"",
+    "v": "Troula Betanzos Grelo F.S.",
+    "f": "2027-04-10",
+    "h": ""
+   },
+   {
+    "l": "Lugo Sala Acasti Reformas",
+    "v": "Sibuscascoche Ribeira Fútbol Sala",
+    "f": "2027-04-10",
+    "h": ""
+   },
+   {
+    "l": "O Parrulo F.S.",
+    "v": "Valladolid Tierno Galván AGROCESA",
+    "f": "2027-04-10",
+    "h": ""
+   },
+   {
+    "l": "Redondela F.S. Rodavigo",
+    "v": "Noia Portus Apostoli",
+    "f": "2027-04-10",
+    "h": "17:00"
+   }
+  ],
+  "25": [
+   {
+    "l": "Valladolid Tierno Galván AGROCESA",
+    "v": "Redondela F.S. Rodavigo",
+    "f": "2027-04-17",
+    "h": ""
+   },
+   {
+    "l": "Noia Portus Apostoli",
+    "v": "Trepalio León Sala",
+    "f": "2027-04-17",
+    "h": ""
+   },
+   {
+    "l": "I.E.S. Coruxo F.S. \"A\"",
+    "v": "Valladolid Sport Sala \"A\"",
+    "f": "2027-04-17",
+    "h": ""
+   },
+   {
+    "l": "Carballiño F.S.",
+    "v": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "f": "2027-04-17",
+    "h": ""
+   },
+   {
+    "l": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "v": "C.D. San Cristobal Cochinillo Tabladillo",
+    "f": "2027-04-17",
+    "h": ""
+   },
+   {
+    "l": "5 Coruña F.S.",
+    "v": "Guardo FS \"A\"",
+    "f": "2027-04-17",
+    "h": ""
+   },
+   {
+    "l": "Troula Betanzos Grelo F.S.",
+    "v": "Lugo Sala Acasti Reformas",
+    "f": "2027-04-17",
+    "h": ""
+   },
+   {
+    "l": "Sibuscascoche Ribeira Fútbol Sala",
+    "v": "O Parrulo F.S.",
+    "f": "2027-04-17",
+    "h": ""
+   }
+  ],
+  "26": [
+   {
+    "l": "Trepalio León Sala",
+    "v": "Redondela F.S. Rodavigo",
+    "f": "2027-04-24",
+    "h": ""
+   },
+   {
+    "l": "Valladolid Sport Sala \"A\"",
+    "v": "Noia Portus Apostoli",
+    "f": "2027-04-24",
+    "h": ""
+   },
+   {
+    "l": "Agrocesa Crianza Ibérica F.S. Salamanca",
+    "v": "I.E.S. Coruxo F.S. \"A\"",
+    "f": "2027-04-24",
+    "h": ""
+   },
+   {
+    "l": "C.D. San Cristobal Cochinillo Tabladillo",
+    "v": "Carballiño F.S.",
+    "f": "2027-04-24",
+    "h": ""
+   },
+   {
+    "l": "Guardo FS \"A\"",
+    "v": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
+    "f": "2027-04-24",
+    "h": ""
+   },
+   {
+    "l": "Lugo Sala Acasti Reformas",
+    "v": "5 Coruña F.S.",
+    "f": "2027-04-24",
+    "h": ""
+   },
+   {
+    "l": "O Parrulo F.S.",
+    "v": "Troula Betanzos Grelo F.S.",
+    "f": "2027-04-24",
+    "h": ""
+   },
+   {
+    "l": "Sibuscascoche Ribeira Fútbol Sala",
+    "v": "Valladolid Tierno Galván AGROCESA",
+    "f": "2027-04-24",
+    "h": ""
+   }
   ]
  },
- "actualizado": "2026-12-11T22:40:13.250Z",
+ "actualizado": "2026-12-12T12:56:38.470Z",
  "jornada": 12,
  "texto": "1\tO Parrulo F.S.\t32\t6\t4\t2\t0\t6\t6\t0\t0\t59\t20\n2\tI.E.S. Coruxo F.S. \"A\"\t31\t6\t4\t1\t1\t6\t6\t0\t0\t58\t30\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t29\t6\t5\t1\t0\t6\t4\t1\t1\t57\t37\n4\tTrepalio León Sala\t23\t6\t4\t1\t1\t6\t3\t1\t2\t53\t30\n5\tNoia Portus Apostoli\t23\t6\t6\t0\t0\t6\t1\t2\t3\t54\t41\n6\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t6\t2\t1\t3\t53\t46\n7\tRedondela F.S. Rodavigo\t19\t6\t3\t0\t3\t6\t3\t1\t2\t60\t52\n8\t5 Coruña F.S.\t16\t6\t4\t0\t2\t6\t1\t1\t4\t48\t49\n9\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t6\t1\t1\t4\t47\t47\n10\tValladolid Tierno Galván AGROCESA\t15\t6\t3\t1\t2\t6\t1\t2\t3\t48\t42\n11\tTroula Betanzos Grelo F.S.\t15\t6\t3\t0\t3\t6\t2\t0\t4\t47\t51\n12\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t6\t2\t1\t3\t6\t1\t0\t5\t44\t60\n13\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t6\t0\t0\t6\t41\t60\n14\tCarballiño F.S.\t8\t6\t2\t2\t2\t6\t0\t0\t6\t38\t64\n15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t6\t0\t0\t6\t29\t78\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t6\t0\t0\t6\t31\t60",
  "forma": {
