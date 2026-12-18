@@ -759,7 +759,8 @@
     "l": "Agrocesa Crianza Ibérica F.S. Salamanca",
     "v": "Trepalio León Sala",
     "f": "2026-12-18",
-    "h": "17:30"
+    "h": "17:30",
+    "r": "5-2"
    },
    {
     "l": "Guardo FS \"A\"",
@@ -1605,9 +1606,9 @@
    }
   ]
  },
- "actualizado": "2026-12-18T00:00:20.030Z",
- "jornada": 13,
- "texto": "1\tO Parrulo F.S.\t35\t6\t4\t2\t0\t7\t7\t0\t0\t63\t22\n2\tI.E.S. Coruxo F.S. \"A\"\t34\t7\t5\t1\t1\t6\t6\t0\t0\t65\t35\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t29\t6\t5\t1\t0\t7\t4\t1\t2\t60\t43\n4\tTrepalio León Sala\t26\t7\t5\t1\t1\t6\t3\t1\t2\t61\t33\n5\tNoia Portus Apostoli\t26\t7\t7\t0\t0\t6\t1\t2\t3\t60\t45\n6\tRedondela F.S. Rodavigo\t22\t7\t4\t0\t3\t6\t3\t1\t2\t66\t55\n7\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t7\t2\t1\t4\t57\t53\n8\t5 Coruña F.S.\t19\t7\t5\t0\t2\t6\t1\t1\t4\t53\t49\n9\tValladolid Tierno Galván AGROCESA\t16\t7\t3\t2\t2\t6\t1\t2\t3\t51\t45\n10\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t7\t1\t1\t5\t51\t53\n11\tTroula Betanzos Grelo F.S.\t16\t6\t3\t0\t3\t7\t2\t1\t4\t50\t54\n12\tCarballiño F.S.\t11\t7\t3\t2\t2\t6\t0\t0\t6\t45\t68\n13\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t7\t2\t1\t4\t6\t1\t0\t5\t46\t64\n14\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t7\t0\t0\t7\t46\t67\n15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t7\t0\t0\t7\t29\t83\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t7\t0\t0\t7\t34\t68",
+ "actualizado": "2026-12-18T21:26:03.163Z",
+ "jornada": 14,
+ "texto": "1\tO Parrulo F.S.\t35\t6\t4\t2\t0\t7\t7\t0\t0\t63\t22\n2\tI.E.S. Coruxo F.S. \"A\"\t34\t7\t5\t1\t1\t6\t6\t0\t0\t65\t35\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t32\t7\t6\t1\t0\t7\t4\t1\t2\t65\t45\n4\tTrepalio León Sala\t26\t7\t5\t1\t1\t7\t3\t1\t3\t63\t38\n5\tNoia Portus Apostoli\t26\t7\t7\t0\t0\t6\t1\t2\t3\t60\t45\n6\tRedondela F.S. Rodavigo\t22\t7\t4\t0\t3\t6\t3\t1\t2\t66\t55\n7\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t7\t2\t1\t4\t57\t53\n8\t5 Coruña F.S.\t19\t7\t5\t0\t2\t6\t1\t1\t4\t53\t49\n9\tValladolid Tierno Galván AGROCESA\t16\t7\t3\t2\t2\t6\t1\t2\t3\t51\t45\n10\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t7\t1\t1\t5\t51\t53\n11\tTroula Betanzos Grelo F.S.\t16\t6\t3\t0\t3\t7\t2\t1\t4\t50\t54\n12\tCarballiño F.S.\t11\t7\t3\t2\t2\t6\t0\t0\t6\t45\t68\n13\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t7\t2\t1\t4\t6\t1\t0\t5\t46\t64\n14\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t7\t0\t0\t7\t46\t67\n15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t7\t0\t0\t7\t29\t83\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t7\t0\t0\t7\t34\t68",
  "forma": {
   "Trepalio León Sala": [
    "7-2",
@@ -1622,7 +1623,8 @@
    "8-3",
    "2-4",
    "2-2",
-   "8-3"
+   "8-3",
+   "2-5"
   ],
   "5 Coruña F.S.": [
    "6-2",
@@ -1682,7 +1684,8 @@
    "4-2",
    "3-6",
    "4-3",
-   "3-6"
+   "3-6",
+   "5-2"
   ],
   "Troula Betanzos Grelo F.S.": [
    "5-3",
@@ -2084,6 +2087,24 @@
    "14\tCarballiño F.S.\t8\t6\t2\t2\t2\t6\t0\t0\t6\t38\t64",
    "15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t6\t0\t0\t6\t29\t78",
    "16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t6\t0\t0\t6\t31\t60"
+  ],
+  "13": [
+   "1\tO Parrulo F.S.\t35\t6\t4\t2\t0\t7\t7\t0\t0\t63\t22",
+   "2\tI.E.S. Coruxo F.S. \"A\"\t34\t7\t5\t1\t1\t6\t6\t0\t0\t65\t35",
+   "3\tAgrocesa Crianza Ibérica F.S. Salamanca\t29\t6\t5\t1\t0\t7\t4\t1\t2\t60\t43",
+   "4\tTrepalio León Sala\t26\t7\t5\t1\t1\t6\t3\t1\t2\t61\t33",
+   "5\tNoia Portus Apostoli\t26\t7\t7\t0\t0\t6\t1\t2\t3\t60\t45",
+   "6\tRedondela F.S. Rodavigo\t22\t7\t4\t0\t3\t6\t3\t1\t2\t66\t55",
+   "7\tLugo Sala Acasti Reformas\t20\t6\t4\t1\t1\t7\t2\t1\t4\t57\t53",
+   "8\t5 Coruña F.S.\t19\t7\t5\t0\t2\t6\t1\t1\t4\t53\t49",
+   "9\tValladolid Tierno Galván AGROCESA\t16\t7\t3\t2\t2\t6\t1\t2\t3\t51\t45",
+   "10\tC.D. San Cristobal Cochinillo Tabladillo\t16\t6\t4\t0\t2\t7\t1\t1\t5\t51\t53",
+   "11\tTroula Betanzos Grelo F.S.\t16\t6\t3\t0\t3\t7\t2\t1\t4\t50\t54",
+   "12\tCarballiño F.S.\t11\t7\t3\t2\t2\t6\t0\t0\t6\t45\t68",
+   "13\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t10\t7\t2\t1\t4\t6\t1\t0\t5\t46\t64",
+   "14\tGuardo FS \"A\"\t9\t6\t3\t0\t3\t7\t0\t0\t7\t46\t67",
+   "15\tSibuscascoche Ribeira Fútbol Sala\t6\t6\t2\t0\t4\t7\t0\t0\t7\t29\t83",
+   "16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t7\t0\t0\t7\t34\t68"
   ]
  }
 }
