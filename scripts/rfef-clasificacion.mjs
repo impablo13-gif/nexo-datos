@@ -1,7 +1,8 @@
 // Descarga la clasificación pública de la RFEF y la guarda como JSON (texto en el mismo formato que "pegar tabla" de Nexo).
 // Uso: node scripts/rfef-clasificacion.mjs <salida.json>   (variables opcionales: RFEF_COMP, RFEF_GRUPO, RFEF_JORNADA)
 // La web exige una cookie de sesión: se pide primero la página, se guarda la cookie y se reenvía.
-import { readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import path from 'node:path'
 
 const q = { prim: '1000120', comp: process.env.RFEF_COMP || '33836170', grupo: process.env.RFEF_GRUPO || '33836171', jor: process.env.RFEF_JORNADA || '' }
 const BASE = 'https://resultados.rfef.es/pnfg/NPcd/'
@@ -135,6 +136,28 @@ export async function descargar(cache = {}, cachePartidos = {}) {
   return { partidos: conResultados(partidos, { ...guardadas, [jornadaMax]: filas }), actualizado: new Date().toISOString(), jornada: Math.max(...filas.map((l) => { const n = l.split('	').map(Number); return n[3] + n[7] })), texto: filas.join('\n'), ...(forma ? { forma } : {}), escudos: escudosDesdeHtml(paginaJornada), tablas: guardadas }
 }
 
+// La web de la RFEF no deja que Nexo descargue sus imágenes (sin CORS): se guarda una copia en escudos/ y se publica esa dirección.
+const PUBLICADO = 'https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/'
+export async function copiarEscudos(escudos, carpeta) {
+  mkdirSync(carpeta, { recursive: true })
+  const out = {}
+  for (const [equipo, url] of Object.entries(escudos)) {
+    out[equipo] = url
+    if (url.startsWith(PUBLICADO)) continue
+    const archivo = path.posix.basename(new URL(url).pathname).replace(/[^\w.-]/g, '_').toLowerCase()
+    const destino = path.join(carpeta, archivo)
+    try {
+      if (!existsSync(destino)) {
+        const r = await fetch(url, { headers: UA })
+        if (!r.ok || !r.headers.get('content-type')?.startsWith('image/')) throw new Error(`HTTP ${r.status}`)
+        writeFileSync(destino, new Uint8Array(await r.arrayBuffer()))
+      }
+      out[equipo] = PUBLICADO + archivo
+    } catch (e) { console.error(`Sin copia del escudo de ${equipo}:`, e.message) } // queda la dirección original
+  }
+  return out
+}
+
 if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
   const salida = process.argv[2] || 'clasificacion.json'
   let previo = {}
@@ -145,6 +168,7 @@ if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
   }
   if (!datos.forma && previo.forma) datos.forma = previo.forma
   if (!Object.keys(datos.escudos).length && previo.escudos) datos.escudos = previo.escudos
+  datos.escudos = await copiarEscudos(datos.escudos, path.join(path.dirname(salida), 'escudos'))
   writeFileSync(salida, JSON.stringify(datos, null, 1) + '\n')
   console.log(`${datos.texto.split('\n').length} equipos, jornada ${datos.jornada} → ${salida}`)
 }
