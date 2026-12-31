@@ -826,12 +826,6 @@
     "h": ""
    },
    {
-    "l": "Carballiño F.S.",
-    "v": "Sibuscascoche Ribeira Fútbol Sala",
-    "f": "2027-01-09",
-    "h": ""
-   },
-   {
     "l": "C.D. Inter Sala Casas Rurales El Rincón del Abuelo",
     "v": "Troula Betanzos Grelo F.S.",
     "f": "2027-01-09",
@@ -846,6 +840,12 @@
    {
     "l": "I.E.S. Coruxo F.S. \"A\"",
     "v": "O Parrulo F.S.",
+    "f": "2027-01-09",
+    "h": "17:00"
+   },
+   {
+    "l": "Carballiño F.S.",
+    "v": "Sibuscascoche Ribeira Fútbol Sala",
     "f": "2027-01-09",
     "h": "17:00"
    },
@@ -1613,7 +1613,7 @@
    }
   ]
  },
- "actualizado": "2026-12-31T01:30:02.675Z",
+ "actualizado": "2026-12-31T19:14:13.388Z",
  "jornada": 14,
  "texto": "1\tO Parrulo F.S.\t38\t7\t5\t2\t0\t7\t7\t0\t0\t71\t23\n2\tI.E.S. Coruxo F.S. \"A\"\t35\t7\t5\t1\t1\t7\t6\t1\t0\t66\t36\n3\tAgrocesa Crianza Ibérica F.S. Salamanca\t32\t7\t6\t1\t0\t7\t4\t1\t2\t65\t45\n4\tNoia Portus Apostoli\t29\t7\t7\t0\t0\t7\t2\t2\t3\t70\t48\n5\tTrepalio León Sala\t26\t7\t5\t1\t1\t7\t3\t1\t3\t63\t38\n6\tRedondela F.S. Rodavigo\t22\t7\t4\t0\t3\t7\t3\t1\t3\t68\t61\n7\tLugo Sala Acasti Reformas\t21\t7\t4\t2\t1\t7\t2\t1\t4\t58\t54\n8\tValladolid Tierno Galván AGROCESA\t19\t8\t4\t2\t2\t6\t1\t2\t3\t58\t48\n9\tC.D. San Cristobal Cochinillo Tabladillo\t19\t7\t5\t0\t2\t7\t1\t1\t5\t57\t55\n10\tTroula Betanzos Grelo F.S.\t19\t7\t4\t0\t3\t7\t2\t1\t4\t58\t58\n11\t5 Coruña F.S.\t19\t7\t5\t0\t2\t7\t1\t1\t5\t57\t57\n12\tC.D. Inter Sala Casas Rurales El Rincón del Abuelo\t11\t7\t2\t1\t4\t7\t1\t1\t5\t49\t67\n13\tCarballiño F.S.\t11\t7\t3\t2\t2\t7\t0\t0\t7\t46\t76\n14\tGuardo FS \"A\"\t9\t7\t3\t0\t4\t7\t0\t0\t7\t49\t77\n15\tSibuscascoche Ribeira Fútbol Sala\t7\t7\t2\t1\t4\t7\t0\t0\t7\t32\t86\n16\tValladolid Sport Sala \"A\"\t6\t6\t2\t0\t4\t8\t0\t0\t8\t37\t75",
  "forma": {
@@ -1877,18 +1877,18 @@
  "escudos": {
   "Trepalio León Sala": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/c4c41890b96782eba09a5c650cba2c2c.jpg",
   "Noia Portus Apostoli": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/206140_50x50.png",
-  "Carballiño F.S.": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/00100_0079008550_escudo_carballi__o.jpg",
   "C.D. Inter Sala Casas Rurales El Rincón del Abuelo": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/1262cfae11b8721824b671e8e7fc57a2.jpg",
   "Valladolid Sport Sala \"A\"": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/544e5b36399de7d83b753e180d391441.jpg",
   "I.E.S. Coruxo F.S. \"A\"": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/00100_0079011101_whatsapp_image_2025_10_13_at_10.07.33_1_.jpeg",
+  "Carballiño F.S.": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/00100_0079008550_escudo_carballi__o.jpg",
   "5 Coruña F.S.": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/f80d6428cfd42dc147aef2bc459cfca2.jpg",
   "Redondela F.S. Rodavigo": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/00100_0079008881_e.logo_nuevo.png",
   "C.D. San Cristobal Cochinillo Tabladillo": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/f0fcbb7d69178842829e25d1e32c406b_xywlkzmy.jpg",
   "Lugo Sala Acasti Reformas": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/00100_0079040091_l.sala_sin_fondo.png",
-  "Sibuscascoche Ribeira Fútbol Sala": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/db9e6e4a191e4b82d50d65b7265fae36.jpg",
   "Troula Betanzos Grelo F.S.": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/00100_0079039558_escudo_troula.jpeg",
   "Agrocesa Crianza Ibérica F.S. Salamanca": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/b9e00b9ecb30faf9cb7e7f37cd71388b_r1tjkult.jpg",
   "O Parrulo F.S.": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/205729_50x50.png",
+  "Sibuscascoche Ribeira Fútbol Sala": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/db9e6e4a191e4b82d50d65b7265fae36.jpg",
   "Valladolid Tierno Galván AGROCESA": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/3ec1690c25d73813302d6fecdb6a6529.jpg",
   "Guardo FS \"A\"": "https://raw.githubusercontent.com/impablo13-gif/nexo-datos/main/escudos/387a089dda8206ec8c88ee8248477f0c.jpg"
  },
