@@ -158,13 +158,34 @@ export async function copiarEscudos(escudos, carpeta) {
   return out
 }
 
+// Motivo para no publicar la tabla nueva, o '' si es creíble frente a la guardada.
+export function noCreible(datos, previo) {
+  if (!previo?.texto) return ''
+  const n = (d) => d.texto.split('\n').length
+  if (n(datos) < n(previo)) return `trae ${n(datos)} equipos y había ${n(previo)}`
+  if (datos.jornada < previo.jornada) return `es de la jornada ${datos.jornada} y ya teníamos la ${previo.jornada}`
+  return ''
+}
+
+// La RFEF responde vacío a ratos: con una tabla guardada de hace menos de este margen basta un aviso; más vieja, falla y avisa por correo.
+const HORAS_MARGEN = 24
+
 if (process.argv[1] && process.argv[1].endsWith('rfef-clasificacion.mjs')) {
   const salida = process.argv[2] || 'clasificacion.json'
   let previo = {}
   try { previo = JSON.parse(readFileSync(salida, 'utf8')) } catch { /* primera vez */ }
   let datos
-  for (let n = 1; ; n++) { // la web de la RFEF falla de vez en cuando: 3 intentos
-    try { datos = await descargar(previo.tablas, previo.partidos); break } catch (e) { if (n === 3) throw e; await new Promise((r) => setTimeout(r, 5000)) }
+  try {
+    for (let n = 1; ; n++) { // 4 intentos, cada vez más espaciados
+      try { datos = await descargar(previo.tablas, previo.partidos); break } catch (e) { if (n === 4) throw e; await new Promise((r) => setTimeout(r, n * 20000)) }
+    }
+    const motivo = noCreible(datos, previo)
+    if (motivo) throw new Error(`Tabla descartada: ${motivo}.`)
+  } catch (e) {
+    const horas = (Date.now() - Date.parse(previo.actualizado)) / 3600000
+    if (!(horas < HORAS_MARGEN)) throw e
+    console.log(`::warning::${e.message} Se conserva la clasificación de hace ${horas.toFixed(1)} h.`)
+    process.exit(0)
   }
   if (!datos.forma && previo.forma) datos.forma = previo.forma
   if (!Object.keys(datos.escudos).length && previo.escudos) datos.escudos = previo.escudos
